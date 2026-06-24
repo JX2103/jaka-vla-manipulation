@@ -1,0 +1,3 @@
+[submodule "packages/joycon-robotics"]
+	path = packages/joycon-robotics
+	url = https://github.com/box2ai-robotics/joycon-robotics.git

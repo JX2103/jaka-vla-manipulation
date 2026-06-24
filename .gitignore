@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Datasets and generated media
+dataset/
+datasets/
+images/
+videos/
+*.mp4
+*.avi
+*.mov
+*.bag
+*.parquet
+*.arrow
+*.npy
+*.npz
+
+# Model artifacts
+checkpoints/
+wandb/
+runs/
+outputs/
+*.so
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Large archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Local/company docs not included in the public repo
+docs/
+
+# Upstream CI configs are not used in this project snapshot
+**/.github/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
